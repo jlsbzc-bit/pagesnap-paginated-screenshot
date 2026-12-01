@@ -1,0 +1,1 @@
+# pagesnap-paginated-screenshot
